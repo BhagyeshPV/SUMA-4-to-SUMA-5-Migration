@@ -1,4 +1,7 @@
-## 📋 Table of Contents
+<div align="center">
+  <h1>Table of Contents</h1>
+</div>
+
 * [Migration Strategy Overview](#-migration-strategy-overview)
 * [Prerequisites & Placeholders](#-prerequisites--placeholders)
 * [Phase 1: Foundation & Core Build](#phase-1-foundation--core-build)
