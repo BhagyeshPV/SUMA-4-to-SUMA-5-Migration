@@ -10,7 +10,7 @@ This repository provides deployment architecture, installation procedures, migra
 | **Level** | L3 — Engineer |
 | **Role** | OS infra Admin building the observability platform |
 | **Scope** | `SUMA` — SUMA 5.0, SLES 15 SP6 / SP7 |
-| **Reference**| [INSTALLATION_GUIDE.md](https://github.com/BhagyeshPV/monitoring-nagios-core/blob/main/INSTALLATION_GUIDE.md) |
+| **Reference**| [MIGRATION.md](https://github.com/BhagyeshPV/SUMA-4-to-SUMA-5-Migration/blob/main/MIGRATION.md) |
 
 ---
 
